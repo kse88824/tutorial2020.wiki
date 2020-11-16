@@ -10,7 +10,7 @@ Welcome to the tutorial2020 wiki!
 * 접촉자와 동선을 파악하는 역학조사를 병행하고 있다.
 * A 경위의 감염경로는 전남대병원으로 파악됐다.
 
-***
+[https://www.msn.com/ko-kr/news/national/%EC%A0%84%EB%82%A8%EB%8C%80%EB%B3%91%EC%9B%90-%EC%BD%94%EB%A1%9C%EB%82%9819-%ED%99%95%EC%82%B0%EC%84%B8-%EA%B3%B3%EA%B3%B3%EC%9C%BC%EB%A1%9C-%EA%B4%91%EC%A3%BC-%EA%B4%91%EC%82%B0%E7%BD%B2-%EA%B2%BD%EC%B0%B0%EA%B4%80-%ED%99%95%EC%A7%84/ar-BB1b3E27?ocid=msedgntp](뉴스)
 
 ## 글자 모양
 > **별표 두개 넣으면 굵게** *하나만 넣으면 기울게*
@@ -23,3 +23,4 @@ Welcome to the tutorial2020 wiki!
 >>  앞으로 나는 내 자신에게 무엇을 언약할 것인가. 포기함으로써 좌절할 것인가, 저항함으로써 방어할 것인가, 도전함으로써 비약할 것인가. 다만 확실한 것은 보다 험난한 길이 남아 있으리라는 예감이다. 이 밤에 나는 예감을 응시하면서 빗소리를 듣는다.
 >박경리, <토지> 서문 중
 
+![나무](https://github.com/kse88824/tutorial2020/raw/main/tree.jpg)
